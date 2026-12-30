@@ -1,10 +1,10 @@
 # BMX Hangar
 
-Un jeu de BMX et de skate pour Windows : un grand hangar industriel, et dehors une montagne entière avec son télésiège.
+Un jeu de BMX, de skate et de VTT pour Windows : un grand hangar industriel, une friche ferroviaire, et une montagne entière avec son télésiège. Trois contrats, 37 spots, des médailles et un fantôme à battre.
 
 ![BMX Hangar](images/affiche.webp)
 
-**[Télécharger le jeu (Windows, environ 1,5 Go)](https://github.com/AutomaTeam/bmx-hangar/releases/latest/download/BMX-Hangar-Windows-x64.zip)** · [Voir la bande-annonce](https://automateam.fr/projets/bmx-hangar/)
+**[Télécharger le jeu (Windows, environ 1,8 Go)](https://github.com/AutomaTeam/bmx-hangar/releases/latest/download/BMX-Hangar-Windows-x64.zip)** · [Voir la bande-annonce](https://automateam.fr/projets/bmx-hangar/)
 
 ## Installer
 
@@ -12,9 +12,23 @@ Un jeu de BMX et de skate pour Windows : un grand hangar industriel, et dehors u
 2. Ouvrir le dossier « BMX Hangar » et lancer `BMX Hangar.exe`.
 3. Si Windows affiche « Windows a protégé votre ordinateur », c'est que le jeu n'est pas signé : « Informations complémentaires », puis « Exécuter quand même ».
 
-Il faut Windows 10 ou 11 en 64 bits et 3 Go libres. Une carte graphique dédiée est conseillée ; la qualité d'image se règle avec F2. Le jeu est en bêta.
+Il faut Windows 10 ou 11 en 64 bits et 5 Go libres le temps de l'installation (3 Go ensuite). Une carte graphique dédiée est conseillée ; la qualité d'image se règle dans les options ou avec F2. Le jeu est en bêta.
 
 ![Superman dans le hangar](images/hangar.webp)
+
+![L'écran d'accueil](images/accueil.webp)
+
+## Le menu, les contrats et les médailles
+
+**Échap** (Start) ouvre le menu et met le jeu en pause. On y choisit le lieu de départ, on suit ses contrats, ses spots, ses médailles et ses sponsors.
+
+- **Trois parties** séparées : chacune garde ses contrats, ses records, ses temps et ses fantômes. Les réglages sont communs. Les records de la version 0.9 se retrouvent dans la partie 1.
+- **Trois contrats** de dix objectifs : le Hangar, la Friche, la Montagne. Scores, lettres R-I-D-E-R, cassette cachée, gros enchaînement, saut à trouver, défi... Un objectif réussi reste gagné, même en roulant sans rien lancer. Seuls les scores demandent une manche (N).
+- **37 spots** nommés : un endroit et la façon de le réussir. Leur nom s'affiche quand on les pose ; la liste et les indices sont dans la page Spots.
+- **Deux défis** : Sacha dans le hangar, Noa sur la place. S'arrêter à côté et appuyer sur **E** (Y) : 60 secondes pour faire mieux.
+- **Cinq sponsors**, à 3, 8, 14, 21 et 30 objectifs : chacun débloque une tenue et une couleur de cadre.
+- **Médailles** de bronze, d'argent et d'or sur les trois pistes. Le fantôme de la meilleure descente roule devant ; il se coupe dans les options.
+- **Confort :** taille des textes, couleurs pour daltoniens, secousses de la caméra, vibrations, synchronisation verticale, plein écran.
 
 ## Commandes à vélo
 
@@ -32,12 +46,14 @@ Il faut Windows 10 ou 11 en 64 bits et 3 Go libres. Une carte graphique dédiée
 | M | flèche gauche | plan des pistes |
 | T puis R | flèche bas puis haut | poser un repère, y revenir |
 | C, V | clics sticks | changer de vue, ralenti |
-| F1 | Start | aide |
-| F2 | Start puis flèche droite | qualité d'image |
+| N | Select bref | manche de 2 minutes : lancer, arrêter |
+| Échap | Start | menu (le jeu est en pause) |
+| F1 |  | aide ; aussi dans le menu, page Commandes |
+| F2 |  | qualité d'image |
+| F3, F4 |  | volume moins, plus |
 | F5 |  | musique (coupée au départ) |
-| F3, F4 | Start puis flèche bas, haut | volume moins, plus |
-|  | Start puis flèche gauche | vibrations pleines, douces, aucune |
-| Échap | Select tenu 1 s | quitter |
+
+Les touches de conduite, la vue, le plan, le repère et la manche se changent dans le menu, Options, « Touches et boutons ».
 
 Figures en l'air : le bouton choisit la famille, l'angle du stick gauche (ou des touches) choisit la figure. Pousser le stick juste au moment de la figure ne lance ni vrille ni salto ; une rotation déjà lancée continue.
 
@@ -68,7 +84,7 @@ Figures en l'air : le bouton choisit la famille, l'angle du stick gauche (ou des
 | L + J, L + K, L + E | RB + X, RB + B, RB + Y (LB aussi) | série 2 : flips, grabs, blunts (tableau ci-dessous) |
 | ↑ puis ↓ | stick haut, bas | manual (↓ puis ↑ : nose manual), à demander aussi juste avant de retomber |
 | L | RB ou LB | revert, à la réception d'une rampe |
-| N | Select bref | session de 2 minutes : score, lettres S-K-A-T-E, gros combo, long grind |
+| N | Select bref | manche de 2 minutes, comme à vélo, avec les lettres S-K-A-T-E en plus dans le hangar |
 
 RB ou LB tenu (L au clavier) donne la série 2. Y ou E de nouveau pendant un grind, avec une autre direction : change de grind sans quitter le rail.
 
@@ -92,6 +108,48 @@ Pour les grinds de la série 2 (RB + Y) : noseblunt slide (↑), bluntslide (↓
 
 ![Grind à skate](images/skate.webp)
 
+## Les VTT
+
+**B tenu** (flèche droite à la manette) ouvre la roue de choix : BMX, skate, VTT de descente, VTT semi-rigide. Une pression brève revient à l'engin précédent.
+
+| | VTT de descente | VTT semi-rigide |
+|---|---|---|
+| Roues | 29 pouces | 27,5 pouces |
+| Suspensions | 200 mm devant et derrière | 120 mm devant |
+| À l'aise dans | rochers, racines, marches, vitesse | pistes rapides, bosses, figures |
+
+| Clavier | Manette | Action |
+|---|---|---|
+| S | LT | freiner des deux roues : la fourche plonge |
+| X | LB au sol | frein arrière seul : en virage, l'arrière dérape et serre la courbe |
+| J tenu + direction | X | descente : whip, moto whip, invert, turndown ; semi-rigide : barspin et ses variantes |
+| K + direction | B | tailwhip et ses variantes |
+| L tenu + direction | RB | table, lookback, euro... |
+| I tenu + direction | LB en l'air | no-hander, superman, can-can, suicide (diagonale haut gauche)... |
+
+Pas de barspin sur le VTT de descente : sa fourche l'empêche, en vrai aussi. Pour vriller, sauter d'abord (Espace) ou prendre un vrai saut : tourner en passant une petite marche ne fait plus vriller.
+
+![Descente en VTT](images/vtt.webp)
+
+## La Friche et la seconde halle
+
+En sortant du hangar côté ouest : une gare de marchandises abandonnée, une place en béton et une grande halle en brique. Les figures et les enchaînements y comptent comme au hangar.
+
+| Lieu | À faire |
+|---|---|
+| **Halle 2** | grande rampe en U de 3,4 m, bac à mousse, rail et module bas, un grand sol libre |
+| **Toit de la halle** | y monter par la rampe, côté montagne (« TOIT ↗ ») ; plans inclinés, bancs, puis le grand saut vers la réception en bois |
+| **Le quai** | rouler dessus, sauter l'escalier, grinder son arête |
+| **Les wagons** | traverser le wagon couvert, retomber sur le quai |
+| **Les conteneurs** | deux conteneurs à sauter, trou de 3 m ; un troisième à traverser |
+| **Le mur** | plan incliné, quart, graffitis |
+| **La place** | terrasse et escalier de 7 marches avec main courante, murets, barre, butte |
+
+- **Bac à mousse :** partir de la plateforme et tenter n'importe quelle figure. On ne tombe jamais : la figure est nommée, mais ne rapporte rien. On repart tout seul de la plateforme, ou plus vite en pédalant.
+- **R** ramène à l'entrée du lieu où tu es : friche, place, halle ou toit.
+
+![La Friche](images/friche.webp)
+
 ## La montagne
 
 Le portail du hangar donne sur la cour. Le télésiège part à côté et monte au sommet.
@@ -102,7 +160,18 @@ Le portail du hangar donne sur la cour. Le télésiège part à côté et monte 
 | Le Chamois | rouge | 1,6 km | 26 | 9,5 m |
 | L'Aigle | noire | 1,5 km | 15 | 15 m |
 
+Chaque piste a deux variantes techniques, pensées pour le VTT.
+
 ![La piste du Chamois](images/montagne.webp)
+
+## La Coupe
+
+À l'arrêt devant une porte de départ, **E** (Y) lance une manche. Depuis le plan (M), Q et D choisissent la piste et E lance aussi. On peut courir avec n'importe quel engin.
+
+- Compte à rebours, puis trois intermédiaires : vert si tu es en avance sur le premier, rouge sinon, avec ta place provisoire.
+- Le fantôme bleu suit la meilleure descente : celle du premier adversaire, puis la tienne dès que tu le bats. Il s'efface quand il est collé à toi.
+- Cinq adversaires inventés. Les trois premiers montent sur le podium.
+- Ces descentes comptent aussi pour le meilleur temps de la piste.
 
 ## Crédits
 

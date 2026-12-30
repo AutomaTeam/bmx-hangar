@@ -4,7 +4,7 @@ Un jeu de BMX, de skate et de VTT pour Windows : un grand hangar industriel, une
 
 ![BMX Hangar](images/affiche.webp)
 
-**[Télécharger le jeu (Windows, environ 1,8 Go)](https://github.com/AutomaTeam/bmx-hangar/releases/latest/download/BMX-Hangar-Windows-x64.zip)** · [Voir la bande-annonce](https://automateam.fr/projets/bmx-hangar/)
+**[Télécharger le jeu (Windows, environ 1,8 Go)](https://github.com/AutomaTeam/bmx-hangar/releases/latest/download/BMX-Hangar-Windows-x64.zip)** · [Voir la bande-annonce](https://automateam.fr/projets/bmx-hangar/) · [La télécharger (1 minute, 1080p, 120 Mo)](https://github.com/AutomaTeam/bmx-hangar/releases/download/v0.10.0/BMX-Hangar-bande-annonce-1080p.mp4)
 
 ## Installer
 
